@@ -116,5 +116,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-01": {
+    "warning_count": 38,
+    "error_count": 10,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "22:09:27 WARNING openstates: no session provided, using active sessions: {'119'}",
+      "22:12:34 WARNING openstates: Duplicate entry in 'documents' - URL: https://www.cbo.gov/publication/62127",
+      "22:14:18 WARNING openstates: Duplicate entry in 'documents' - URL: https://www.congress.gov/119/crpt/hrpt108/CRPT-119hrpt108.pdf"
+    ],
+    "failure_type": "NONE",
+    "error_summary": "23:15:23 WARNING openstates: Error parsing votes for bill SJRES 104: HTTPSConnectionPool(host='www.senate.gov', port=443): Max retries exceeded with url: /legislative/LIS/roll_call_votes/vote1192/vote"
   }
 }
